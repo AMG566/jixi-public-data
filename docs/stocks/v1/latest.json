@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T03:37:41Z",
+  "generated_at": "2026-12-01T11:05:01Z",
   "schema_version": 1,
   "source": "AKShare / 巨潮资讯公开信息",
   "stocks": [
@@ -20622,7 +20622,7 @@
       "code": "600057",
       "exchange": "SSE",
       "market": "A",
-      "name": "XD厦门象",
+      "name": "厦门象屿",
       "status": "listed"
     },
     {
@@ -22330,7 +22330,7 @@
       "code": "600380",
       "exchange": "SSE",
       "market": "A",
-      "name": "健康元",
+      "name": "XD健康元",
       "status": "listed"
     },
     {
@@ -22344,7 +22344,7 @@
       "code": "600382",
       "exchange": "SSE",
       "market": "A",
-      "name": "广东明珠",
+      "name": "XD广东明",
       "status": "listed"
     },
     {
@@ -23786,7 +23786,7 @@
       "code": "600663",
       "exchange": "SSE",
       "market": "A",
-      "name": "XD陆家嘴",
+      "name": "陆家嘴",
       "status": "listed"
     },
     {
@@ -28231,7 +28231,7 @@
       "code": "603187",
       "exchange": "SSE",
       "market": "A",
-      "name": "XD海容冷",
+      "name": "海容冷链",
       "status": "listed"
     },
     {
@@ -30072,7 +30072,7 @@
       "code": "603638",
       "exchange": "SSE",
       "market": "A",
-      "name": "艾迪精密",
+      "name": "XD艾迪精",
       "status": "listed"
     },
     {
@@ -35707,7 +35707,7 @@
       "code": "688629",
       "exchange": "SSE",
       "market": "A",
-      "name": "华丰科技",
+      "name": "XD华丰科",
       "status": "listed"
     },
     {
@@ -36491,7 +36491,7 @@
       "code": "688818",
       "exchange": "SSE",
       "market": "A",
-      "name": "XD电科蓝",
+      "name": "电科蓝天",
       "status": "listed"
     },
     {
@@ -36589,7 +36589,7 @@
       "code": "920002",
       "exchange": "SSE",
       "market": "A",
-      "name": "万达轴承",
+      "name": "XD万达轴",
       "status": "listed"
     },
     {
@@ -37653,7 +37653,7 @@
       "code": "920229",
       "exchange": "SSE",
       "market": "A",
-      "name": "XD世纪数",
+      "name": "世纪数码",
       "status": "listed"
     },
     {
@@ -37779,7 +37779,7 @@
       "code": "920269",
       "exchange": "SSE",
       "market": "A",
-      "name": "杰锋动力",
+      "name": "XD杰锋动",
       "status": "listed"
     },
     {
@@ -39071,5 +39071,5 @@
       "status": "listed"
     }
   ],
-  "version": "20261130-033741"
+  "version": "20261201-110501"
 }
