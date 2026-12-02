@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T11:05:01Z",
+  "generated_at": "2026-12-02T17:42:46Z",
   "schema_version": 1,
   "source": "AKShare / 巨潮资讯公开信息",
   "stocks": [
@@ -12789,7 +12789,7 @@
       "code": "300366",
       "exchange": "SZSE",
       "market": "A",
-      "name": "ST创意",
+      "name": "创意信息",
       "status": "listed"
     },
     {
@@ -14777,7 +14777,7 @@
       "code": "300663",
       "exchange": "SZSE",
       "market": "A",
-      "name": "科蓝软件",
+      "name": "ST科蓝",
       "status": "listed"
     },
     {
@@ -22330,7 +22330,7 @@
       "code": "600380",
       "exchange": "SSE",
       "market": "A",
-      "name": "XD健康元",
+      "name": "健康元",
       "status": "listed"
     },
     {
@@ -22344,7 +22344,7 @@
       "code": "600382",
       "exchange": "SSE",
       "market": "A",
-      "name": "XD广东明",
+      "name": "广东明珠",
       "status": "listed"
     },
     {
@@ -25802,7 +25802,7 @@
       "code": "601091",
       "exchange": "SSE",
       "market": "A",
-      "name": "沈鼓集团",
+      "name": "XD沈鼓集",
       "status": "listed"
     },
     {
@@ -30072,7 +30072,7 @@
       "code": "603638",
       "exchange": "SSE",
       "market": "A",
-      "name": "XD艾迪精",
+      "name": "艾迪精密",
       "status": "listed"
     },
     {
@@ -32704,7 +32704,7 @@
       "code": "688077",
       "exchange": "SSE",
       "market": "A",
-      "name": "大地熊",
+      "name": "XD大地熊",
       "status": "listed"
     },
     {
@@ -35707,7 +35707,7 @@
       "code": "688629",
       "exchange": "SSE",
       "market": "A",
-      "name": "XD华丰科",
+      "name": "华丰科技",
       "status": "listed"
     },
     {
@@ -36558,6 +36558,13 @@
       "status": "listed"
     },
     {
+      "code": "688845",
+      "exchange": "SSE",
+      "market": "A",
+      "name": "N傲拓",
+      "status": "listed"
+    },
+    {
       "code": "688981",
       "exchange": "SSE",
       "market": "A",
@@ -36589,7 +36596,7 @@
       "code": "920002",
       "exchange": "SSE",
       "market": "A",
-      "name": "XD万达轴",
+      "name": "万达轴承",
       "status": "listed"
     },
     {
@@ -37779,7 +37786,7 @@
       "code": "920269",
       "exchange": "SSE",
       "market": "A",
-      "name": "XD杰锋动",
+      "name": "杰锋动力",
       "status": "listed"
     },
     {
@@ -39071,5 +39078,5 @@
       "status": "listed"
     }
   ],
-  "version": "20261201-110501"
+  "version": "20261202-174246"
 }
