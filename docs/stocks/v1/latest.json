@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T17:42:46Z",
+  "generated_at": "2026-12-03T21:41:56Z",
   "schema_version": 1,
   "source": "AKShare / 巨潮资讯公开信息",
   "stocks": [
@@ -1519,7 +1519,7 @@
       "code": "000698",
       "exchange": "SZSE",
       "market": "A",
-      "name": "ST沈化",
+      "name": "沈阳化工",
       "status": "listed"
     },
     {
@@ -22764,7 +22764,7 @@
       "code": "600483",
       "exchange": "SSE",
       "market": "A",
-      "name": "福能股份",
+      "name": "XD福能股",
       "status": "listed"
     },
     {
@@ -24591,7 +24591,7 @@
       "code": "600801",
       "exchange": "SSE",
       "market": "A",
-      "name": "华新建材",
+      "name": "XD华新建",
       "status": "listed"
     },
     {
@@ -24794,7 +24794,7 @@
       "code": "600838",
       "exchange": "SSE",
       "market": "A",
-      "name": "上海九百",
+      "name": "XD上海九",
       "status": "listed"
     },
     {
@@ -25802,7 +25802,7 @@
       "code": "601091",
       "exchange": "SSE",
       "market": "A",
-      "name": "XD沈鼓集",
+      "name": "沈鼓集团",
       "status": "listed"
     },
     {
@@ -26761,7 +26761,7 @@
       "code": "601816",
       "exchange": "SSE",
       "market": "A",
-      "name": "京沪高铁",
+      "name": "XD京沪高",
       "status": "listed"
     },
     {
@@ -32704,7 +32704,7 @@
       "code": "688077",
       "exchange": "SSE",
       "market": "A",
-      "name": "XD大地熊",
+      "name": "大地熊",
       "status": "listed"
     },
     {
@@ -32985,13 +32985,6 @@
       "exchange": "SSE",
       "market": "A",
       "name": "华海清科",
-      "status": "listed"
-    },
-    {
-      "code": "688121",
-      "exchange": "SSE",
-      "market": "A",
-      "name": "*ST卓然",
       "status": "listed"
     },
     {
@@ -36561,7 +36554,7 @@
       "code": "688845",
       "exchange": "SSE",
       "market": "A",
-      "name": "N傲拓",
+      "name": "C傲拓",
       "status": "listed"
     },
     {
@@ -37909,6 +37902,13 @@
       "status": "listed"
     },
     {
+      "code": "920319",
+      "exchange": "SSE",
+      "market": "A",
+      "name": "N天广实",
+      "status": "listed"
+    },
+    {
       "code": "920339",
       "exchange": "SSE",
       "market": "A",
@@ -39078,5 +39078,5 @@
       "status": "listed"
     }
   ],
-  "version": "20261202-174246"
+  "version": "20261203-214156"
 }
