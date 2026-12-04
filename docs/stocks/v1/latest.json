@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T21:41:56Z",
+  "generated_at": "2026-12-04T11:10:37Z",
   "schema_version": 1,
   "source": "AKShare / 巨潮资讯公开信息",
   "stocks": [
@@ -2275,7 +2275,7 @@
       "code": "000877",
       "exchange": "SZSE",
       "market": "A",
-      "name": "天山股份",
+      "name": "ST天山",
       "status": "listed"
     },
     {
@@ -22764,7 +22764,7 @@
       "code": "600483",
       "exchange": "SSE",
       "market": "A",
-      "name": "XD福能股",
+      "name": "福能股份",
       "status": "listed"
     },
     {
@@ -24031,7 +24031,7 @@
       "code": "600710",
       "exchange": "SSE",
       "market": "A",
-      "name": "苏美达",
+      "name": "XD苏美达",
       "status": "listed"
     },
     {
@@ -24591,7 +24591,7 @@
       "code": "600801",
       "exchange": "SSE",
       "market": "A",
-      "name": "XD华新建",
+      "name": "华新建材",
       "status": "listed"
     },
     {
@@ -24794,7 +24794,7 @@
       "code": "600838",
       "exchange": "SSE",
       "market": "A",
-      "name": "XD上海九",
+      "name": "上海九百",
       "status": "listed"
     },
     {
@@ -25914,7 +25914,7 @@
       "code": "601123",
       "exchange": "SSE",
       "market": "A",
-      "name": "马矿股份",
+      "name": "XD马矿股",
       "status": "listed"
     },
     {
@@ -26761,7 +26761,7 @@
       "code": "601816",
       "exchange": "SSE",
       "market": "A",
-      "name": "XD京沪高",
+      "name": "京沪高铁",
       "status": "listed"
     },
     {
@@ -28672,7 +28672,7 @@
       "code": "603270",
       "exchange": "SSE",
       "market": "A",
-      "name": "金帝股份",
+      "name": "XD金帝股",
       "status": "listed"
     },
     {
@@ -33544,7 +33544,7 @@
       "code": "688213",
       "exchange": "SSE",
       "market": "A",
-      "name": "思特威",
+      "name": "XD思特威",
       "status": "listed"
     },
     {
@@ -37905,7 +37905,7 @@
       "code": "920319",
       "exchange": "SSE",
       "market": "A",
-      "name": "N天广实",
+      "name": "天广实",
       "status": "listed"
     },
     {
@@ -39078,5 +39078,5 @@
       "status": "listed"
     }
   ],
-  "version": "20261203-214156"
+  "version": "20261204-111037"
 }
