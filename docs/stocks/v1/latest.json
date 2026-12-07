@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T03:23:36Z",
+  "generated_at": "2026-12-07T03:43:21Z",
   "schema_version": 1,
   "source": "AKShare / 巨潮资讯公开信息",
   "stocks": [
@@ -22309,7 +22309,7 @@
       "code": "600377",
       "exchange": "SSE",
       "market": "A",
-      "name": "宁沪高速",
+      "name": "XD宁沪高",
       "status": "listed"
     },
     {
@@ -24031,7 +24031,7 @@
       "code": "600710",
       "exchange": "SSE",
       "market": "A",
-      "name": "XD苏美达",
+      "name": "苏美达",
       "status": "listed"
     },
     {
@@ -24388,7 +24388,7 @@
       "code": "600765",
       "exchange": "SSE",
       "market": "A",
-      "name": "中航重机",
+      "name": "XD中航重",
       "status": "listed"
     },
     {
@@ -25914,7 +25914,7 @@
       "code": "601123",
       "exchange": "SSE",
       "market": "A",
-      "name": "XD马矿股",
+      "name": "马矿股份",
       "status": "listed"
     },
     {
@@ -28672,7 +28672,7 @@
       "code": "603270",
       "exchange": "SSE",
       "market": "A",
-      "name": "XD金帝股",
+      "name": "金帝股份",
       "status": "listed"
     },
     {
@@ -29134,7 +29134,7 @@
       "code": "603350",
       "exchange": "SSE",
       "market": "A",
-      "name": "安乃达",
+      "name": "XD安乃达",
       "status": "listed"
     },
     {
@@ -30842,7 +30842,7 @@
       "code": "603856",
       "exchange": "SSE",
       "market": "A",
-      "name": "东宏股份",
+      "name": "XD东宏股",
       "status": "listed"
     },
     {
@@ -33544,7 +33544,7 @@
       "code": "688213",
       "exchange": "SSE",
       "market": "A",
-      "name": "XD思特威",
+      "name": "思特威",
       "status": "listed"
     },
     {
@@ -39078,5 +39078,5 @@
       "status": "listed"
     }
   ],
-  "version": "20261206-032336"
+  "version": "20261207-034321"
 }
