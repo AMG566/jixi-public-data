@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T03:43:21Z",
+  "generated_at": "2026-12-08T07:49:27Z",
   "schema_version": 1,
   "source": "AKShare / 巨潮资讯公开信息",
   "stocks": [
@@ -14035,7 +14035,7 @@
       "code": "300554",
       "exchange": "SZSE",
       "market": "A",
-      "name": "三超新材",
+      "name": "博达新能",
       "status": "listed"
     },
     {
@@ -20178,6 +20178,13 @@
       "status": "listed"
     },
     {
+      "code": "301661",
+      "exchange": "SZSE",
+      "market": "A",
+      "name": "N猎奇智能",
+      "status": "listed"
+    },
+    {
       "code": "301662",
       "exchange": "SZSE",
       "market": "A",
@@ -22309,7 +22316,7 @@
       "code": "600377",
       "exchange": "SSE",
       "market": "A",
-      "name": "XD宁沪高",
+      "name": "宁沪高速",
       "status": "listed"
     },
     {
@@ -22365,7 +22372,7 @@
       "code": "600388",
       "exchange": "SSE",
       "market": "A",
-      "name": "紫金龙净",
+      "name": "XD紫金龙",
       "status": "listed"
     },
     {
@@ -22869,7 +22876,7 @@
       "code": "600502",
       "exchange": "SSE",
       "market": "A",
-      "name": "安徽建工",
+      "name": "XD安徽建",
       "status": "listed"
     },
     {
@@ -24388,7 +24395,7 @@
       "code": "600765",
       "exchange": "SSE",
       "market": "A",
-      "name": "XD中航重",
+      "name": "中航重机",
       "status": "listed"
     },
     {
@@ -29134,7 +29141,7 @@
       "code": "603350",
       "exchange": "SSE",
       "market": "A",
-      "name": "XD安乃达",
+      "name": "安乃达",
       "status": "listed"
     },
     {
@@ -30842,7 +30849,7 @@
       "code": "603856",
       "exchange": "SSE",
       "market": "A",
-      "name": "XD东宏股",
+      "name": "东宏股份",
       "status": "listed"
     },
     {
@@ -32641,7 +32648,7 @@
       "code": "688067",
       "exchange": "SSE",
       "market": "A",
-      "name": "爱威科技",
+      "name": "XD爱威科",
       "status": "listed"
     },
     {
@@ -36995,7 +37002,7 @@
       "code": "920082",
       "exchange": "SSE",
       "market": "A",
-      "name": "方正阀门",
+      "name": "XD方正阀",
       "status": "listed"
     },
     {
@@ -39078,5 +39085,5 @@
       "status": "listed"
     }
   ],
-  "version": "20261207-034321"
+  "version": "20261208-074927"
 }
