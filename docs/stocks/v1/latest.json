@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T07:49:27Z",
+  "generated_at": "2026-12-09T06:57:36Z",
   "schema_version": 1,
   "source": "AKShare / 巨潮资讯公开信息",
   "stocks": [
@@ -20181,7 +20181,7 @@
       "code": "301661",
       "exchange": "SZSE",
       "market": "A",
-      "name": "N猎奇智能",
+      "name": "C猎奇智能",
       "status": "listed"
     },
     {
@@ -22372,7 +22372,7 @@
       "code": "600388",
       "exchange": "SSE",
       "market": "A",
-      "name": "XD紫金龙",
+      "name": "紫金龙净",
       "status": "listed"
     },
     {
@@ -22876,7 +22876,7 @@
       "code": "600502",
       "exchange": "SSE",
       "market": "A",
-      "name": "XD安徽建",
+      "name": "安徽建工",
       "status": "listed"
     },
     {
@@ -25487,7 +25487,7 @@
       "code": "600985",
       "exchange": "SSE",
       "market": "A",
-      "name": "淮北矿业",
+      "name": "XD淮北矿",
       "status": "listed"
     },
     {
@@ -30590,7 +30590,7 @@
       "code": "603778",
       "exchange": "SSE",
       "market": "A",
-      "name": "国晟科技",
+      "name": "ST国晟",
       "status": "listed"
     },
     {
@@ -32648,7 +32648,7 @@
       "code": "688067",
       "exchange": "SSE",
       "market": "A",
-      "name": "XD爱威科",
+      "name": "爱威科技",
       "status": "listed"
     },
     {
@@ -32816,7 +32816,7 @@
       "code": "688093",
       "exchange": "SSE",
       "market": "A",
-      "name": "世华科技",
+      "name": "XD世华科",
       "status": "listed"
     },
     {
@@ -36561,7 +36561,7 @@
       "code": "688845",
       "exchange": "SSE",
       "market": "A",
-      "name": "C傲拓",
+      "name": "傲拓科技",
       "status": "listed"
     },
     {
@@ -37002,7 +37002,7 @@
       "code": "920082",
       "exchange": "SSE",
       "market": "A",
-      "name": "XD方正阀",
+      "name": "方正阀门",
       "status": "listed"
     },
     {
@@ -39085,5 +39085,5 @@
       "status": "listed"
     }
   ],
-  "version": "20261208-074927"
+  "version": "20261209-065736"
 }
