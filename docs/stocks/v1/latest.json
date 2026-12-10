@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T06:57:36Z",
+  "generated_at": "2026-12-10T10:38:47Z",
   "schema_version": 1,
   "source": "AKShare / 巨潮资讯公开信息",
   "stocks": [
@@ -25487,7 +25487,7 @@
       "code": "600985",
       "exchange": "SSE",
       "market": "A",
-      "name": "XD淮北矿",
+      "name": "淮北矿业",
       "status": "listed"
     },
     {
@@ -26257,7 +26257,7 @@
       "code": "601336",
       "exchange": "SSE",
       "market": "A",
-      "name": "新华保险",
+      "name": "XD新华保",
       "status": "listed"
     },
     {
@@ -26824,7 +26824,7 @@
       "code": "601860",
       "exchange": "SSE",
       "market": "A",
-      "name": "紫金银行",
+      "name": "XD紫金银",
       "status": "listed"
     },
     {
@@ -27776,7 +27776,7 @@
       "code": "603101",
       "exchange": "SSE",
       "market": "A",
-      "name": "汇嘉时代",
+      "name": "XD汇嘉时",
       "status": "listed"
     },
     {
@@ -32816,7 +32816,7 @@
       "code": "688093",
       "exchange": "SSE",
       "market": "A",
-      "name": "XD世华科",
+      "name": "世华科技",
       "status": "listed"
     },
     {
@@ -37254,7 +37254,7 @@
       "code": "920138",
       "exchange": "SSE",
       "market": "A",
-      "name": "杰理科技",
+      "name": "XD杰理科",
       "status": "listed"
     },
     {
@@ -39085,5 +39085,5 @@
       "status": "listed"
     }
   ],
-  "version": "20261209-065736"
+  "version": "20261210-103847"
 }
