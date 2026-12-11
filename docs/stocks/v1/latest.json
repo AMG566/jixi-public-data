@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T10:38:47Z",
+  "generated_at": "2026-12-11T11:41:18Z",
   "schema_version": 1,
   "source": "AKShare / 巨潮资讯公开信息",
   "stocks": [
@@ -24255,7 +24255,7 @@
       "code": "600742",
       "exchange": "SSE",
       "market": "A",
-      "name": "富维股份",
+      "name": "XD富维股",
       "status": "listed"
     },
     {
@@ -24745,7 +24745,7 @@
       "code": "600827",
       "exchange": "SSE",
       "market": "A",
-      "name": "百联股份",
+      "name": "XD百联股",
       "status": "listed"
     },
     {
@@ -25158,7 +25158,7 @@
       "code": "600901",
       "exchange": "SSE",
       "market": "A",
-      "name": "江苏金租",
+      "name": "XD江苏金",
       "status": "listed"
     },
     {
@@ -25956,7 +25956,7 @@
       "code": "601136",
       "exchange": "SSE",
       "market": "A",
-      "name": "首创证券",
+      "name": "XD首创证",
       "status": "listed"
     },
     {
@@ -26068,7 +26068,7 @@
       "code": "601188",
       "exchange": "SSE",
       "market": "A",
-      "name": "龙江交通",
+      "name": "XD龙江交",
       "status": "listed"
     },
     {
@@ -26236,14 +26236,14 @@
       "code": "601328",
       "exchange": "SSE",
       "market": "A",
-      "name": "交通银行",
+      "name": "XD交通银",
       "status": "listed"
     },
     {
       "code": "601330",
       "exchange": "SSE",
       "market": "A",
-      "name": "绿色动力",
+      "name": "XD绿色动",
       "status": "listed"
     },
     {
@@ -26257,7 +26257,7 @@
       "code": "601336",
       "exchange": "SSE",
       "market": "A",
-      "name": "XD新华保",
+      "name": "新华保险",
       "status": "listed"
     },
     {
@@ -26558,7 +26558,7 @@
       "code": "601658",
       "exchange": "SSE",
       "market": "A",
-      "name": "邮储银行",
+      "name": "XD邮储银",
       "status": "listed"
     },
     {
@@ -26824,7 +26824,7 @@
       "code": "601860",
       "exchange": "SSE",
       "market": "A",
-      "name": "XD紫金银",
+      "name": "紫金银行",
       "status": "listed"
     },
     {
@@ -27090,7 +27090,7 @@
       "code": "601988",
       "exchange": "SSE",
       "market": "A",
-      "name": "中国银行",
+      "name": "XD中国银",
       "status": "listed"
     },
     {
@@ -27776,7 +27776,7 @@
       "code": "603101",
       "exchange": "SSE",
       "market": "A",
-      "name": "XD汇嘉时",
+      "name": "汇嘉时代",
       "status": "listed"
     },
     {
@@ -28665,7 +28665,7 @@
       "code": "603268",
       "exchange": "SSE",
       "market": "A",
-      "name": "松发股份",
+      "name": "恒力重工",
       "status": "listed"
     },
     {
@@ -34941,13 +34941,6 @@
       "status": "listed"
     },
     {
-      "code": "688496",
-      "exchange": "SSE",
-      "market": "A",
-      "name": "*ST清越",
-      "status": "listed"
-    },
-    {
       "code": "688498",
       "exchange": "SSE",
       "market": "A",
@@ -36743,7 +36736,7 @@
       "code": "920026",
       "exchange": "SSE",
       "market": "A",
-      "name": "卓兆点胶",
+      "name": "XD卓兆点",
       "status": "listed"
     },
     {
@@ -37153,6 +37146,13 @@
       "status": "listed"
     },
     {
+      "code": "920113",
+      "exchange": "SSE",
+      "market": "A",
+      "name": "N邦泽",
+      "status": "listed"
+    },
+    {
       "code": "920116",
       "exchange": "SSE",
       "market": "A",
@@ -37254,7 +37254,7 @@
       "code": "920138",
       "exchange": "SSE",
       "market": "A",
-      "name": "XD杰理科",
+      "name": "杰理科技",
       "status": "listed"
     },
     {
@@ -39085,5 +39085,5 @@
       "status": "listed"
     }
   ],
-  "version": "20261210-103847"
+  "version": "20261211-114118"
 }
