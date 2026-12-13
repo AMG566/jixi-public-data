@@ -3,11 +3,11 @@
   "dividend_changed_count": 378,
   "dividend_record_count": 378,
   "dividend_removed_count": 0,
-  "generated_at": "2026-12-12T11:56:10Z",
+  "generated_at": "2026-12-13T09:44:09Z",
   "message": "由 GitHub Actions 自动生成",
   "schema_version": 1,
   "stock_added_count": 0,
   "stock_library_count": 5583,
   "stock_removed_count": 0,
-  "version": "20261212-115610"
+  "version": "20261213-094409"
 }
