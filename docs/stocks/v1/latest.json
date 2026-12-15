@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T10:07:01Z",
+  "generated_at": "2026-12-15T16:09:02Z",
   "schema_version": 1,
   "source": "AKShare / 巨潮资讯公开信息",
   "stocks": [
@@ -5754,7 +5754,7 @@
       "code": "002305",
       "exchange": "SZSE",
       "market": "A",
-      "name": "*ST南置",
+      "name": "ST南置",
       "status": "listed"
     },
     {
@@ -20174,7 +20174,7 @@
       "code": "301661",
       "exchange": "SZSE",
       "market": "A",
-      "name": "C猎奇智能",
+      "name": "猎奇智能",
       "status": "listed"
     },
     {
@@ -21805,7 +21805,7 @@
       "code": "600282",
       "exchange": "SSE",
       "market": "A",
-      "name": "南钢股份",
+      "name": "XD南钢股",
       "status": "listed"
     },
     {
@@ -24731,7 +24731,7 @@
       "code": "600826",
       "exchange": "SSE",
       "market": "A",
-      "name": "兰生股份",
+      "name": "XD兰生股",
       "status": "listed"
     },
     {
@@ -26999,7 +26999,7 @@
       "code": "601939",
       "exchange": "SSE",
       "market": "A",
-      "name": "XD建设银",
+      "name": "建设银行",
       "status": "listed"
     },
     {
@@ -28035,7 +28035,7 @@
       "code": "603155",
       "exchange": "SSE",
       "market": "A",
-      "name": "新亚强",
+      "name": "XD新亚强",
       "status": "listed"
     },
     {
@@ -30961,7 +30961,7 @@
       "code": "603882",
       "exchange": "SSE",
       "market": "A",
-      "name": "XD金域医",
+      "name": "金域医学",
       "status": "listed"
     },
     {
@@ -33040,7 +33040,7 @@
       "code": "688130",
       "exchange": "SSE",
       "market": "A",
-      "name": "晶华微",
+      "name": "*ST晶华",
       "status": "listed"
     },
     {
@@ -36393,7 +36393,7 @@
       "code": "688799",
       "exchange": "SSE",
       "market": "A",
-      "name": "XD华纳药",
+      "name": "华纳药厂",
       "status": "listed"
     },
     {
@@ -37317,7 +37317,7 @@
       "code": "920160",
       "exchange": "SSE",
       "market": "A",
-      "name": "北矿检测",
+      "name": "XD北矿检",
       "status": "listed"
     },
     {
@@ -39078,5 +39078,5 @@
       "status": "listed"
     }
   ],
-  "version": "20261214-100701"
+  "version": "20261215-160902"
 }
