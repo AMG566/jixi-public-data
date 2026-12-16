@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T16:09:02Z",
+  "generated_at": "2026-12-16T09:55:56Z",
   "schema_version": 1,
   "source": "AKShare / 巨潮资讯公开信息",
   "stocks": [
@@ -21805,7 +21805,7 @@
       "code": "600282",
       "exchange": "SSE",
       "market": "A",
-      "name": "XD南钢股",
+      "name": "南钢股份",
       "status": "listed"
     },
     {
@@ -24731,7 +24731,7 @@
       "code": "600826",
       "exchange": "SSE",
       "market": "A",
-      "name": "XD兰生股",
+      "name": "兰生股份",
       "status": "listed"
     },
     {
@@ -25088,7 +25088,7 @@
       "code": "600887",
       "exchange": "SSE",
       "market": "A",
-      "name": "伊利股份",
+      "name": "XD伊利股",
       "status": "listed"
     },
     {
@@ -25340,7 +25340,7 @@
       "code": "600961",
       "exchange": "SSE",
       "market": "A",
-      "name": "株冶集团",
+      "name": "XD株冶集",
       "status": "listed"
     },
     {
@@ -26705,7 +26705,7 @@
       "code": "601788",
       "exchange": "SSE",
       "market": "A",
-      "name": "光大证券",
+      "name": "XD光大证",
       "status": "listed"
     },
     {
@@ -28035,7 +28035,7 @@
       "code": "603155",
       "exchange": "SSE",
       "market": "A",
-      "name": "XD新亚强",
+      "name": "新亚强",
       "status": "listed"
     },
     {
@@ -34167,7 +34167,7 @@
       "code": "688318",
       "exchange": "SSE",
       "market": "A",
-      "name": "财富趋势",
+      "name": "XD财富趋",
       "status": "listed"
     },
     {
@@ -37317,7 +37317,7 @@
       "code": "920160",
       "exchange": "SSE",
       "market": "A",
-      "name": "XD北矿检",
+      "name": "北矿检测",
       "status": "listed"
     },
     {
@@ -39078,5 +39078,5 @@
       "status": "listed"
     }
   ],
-  "version": "20261215-160902"
+  "version": "20261216-095556"
 }
