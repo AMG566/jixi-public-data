@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T09:55:56Z",
+  "generated_at": "2026-12-17T02:40:18Z",
   "schema_version": 1,
   "source": "AKShare / 巨潮资讯公开信息",
   "stocks": [
@@ -20818,7 +20818,7 @@
       "code": "600098",
       "exchange": "SSE",
       "market": "A",
-      "name": "广州发展",
+      "name": "XD广州发",
       "status": "listed"
     },
     {
@@ -22281,7 +22281,7 @@
       "code": "600372",
       "exchange": "SSE",
       "market": "A",
-      "name": "中航机载",
+      "name": "XD中航机",
       "status": "listed"
     },
     {
@@ -25088,7 +25088,7 @@
       "code": "600887",
       "exchange": "SSE",
       "market": "A",
-      "name": "XD伊利股",
+      "name": "伊利股份",
       "status": "listed"
     },
     {
@@ -25340,7 +25340,7 @@
       "code": "600961",
       "exchange": "SSE",
       "market": "A",
-      "name": "XD株冶集",
+      "name": "株冶集团",
       "status": "listed"
     },
     {
@@ -26705,7 +26705,7 @@
       "code": "601788",
       "exchange": "SSE",
       "market": "A",
-      "name": "XD光大证",
+      "name": "光大证券",
       "status": "listed"
     },
     {
@@ -29001,7 +29001,7 @@
       "code": "603325",
       "exchange": "SSE",
       "market": "A",
-      "name": "博隆技术",
+      "name": "XD博隆技",
       "status": "listed"
     },
     {
@@ -34167,7 +34167,7 @@
       "code": "688318",
       "exchange": "SSE",
       "market": "A",
-      "name": "XD财富趋",
+      "name": "财富趋势",
       "status": "listed"
     },
     {
@@ -36883,7 +36883,7 @@
       "code": "920062",
       "exchange": "SSE",
       "market": "A",
-      "name": "科润智控",
+      "name": "XD科润智",
       "status": "listed"
     },
     {
@@ -39078,5 +39078,5 @@
       "status": "listed"
     }
   ],
-  "version": "20261216-095556"
+  "version": "20261217-024018"
 }
