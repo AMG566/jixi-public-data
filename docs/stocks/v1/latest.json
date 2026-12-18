@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T02:40:18Z",
+  "generated_at": "2026-12-18T01:38:31Z",
   "schema_version": 1,
   "source": "AKShare / 巨潮资讯公开信息",
   "stocks": [
@@ -20818,7 +20818,7 @@
       "code": "600098",
       "exchange": "SSE",
       "market": "A",
-      "name": "XD广州发",
+      "name": "广州发展",
       "status": "listed"
     },
     {
@@ -21028,7 +21028,7 @@
       "code": "600132",
       "exchange": "SSE",
       "market": "A",
-      "name": "重庆啤酒",
+      "name": "XD重庆啤",
       "status": "listed"
     },
     {
@@ -22281,7 +22281,7 @@
       "code": "600372",
       "exchange": "SSE",
       "market": "A",
-      "name": "XD中航机",
+      "name": "中航机载",
       "status": "listed"
     },
     {
@@ -22974,7 +22974,7 @@
       "code": "600519",
       "exchange": "SSE",
       "market": "A",
-      "name": "贵州茅台",
+      "name": "XD贵州茅",
       "status": "listed"
     },
     {
@@ -29001,7 +29001,7 @@
       "code": "603325",
       "exchange": "SSE",
       "market": "A",
-      "name": "XD博隆技",
+      "name": "博隆技术",
       "status": "listed"
     },
     {
@@ -29617,7 +29617,7 @@
       "code": "603508",
       "exchange": "SSE",
       "market": "A",
-      "name": "思维列控",
+      "name": "XD思维列",
       "status": "listed"
     },
     {
@@ -36883,7 +36883,7 @@
       "code": "920062",
       "exchange": "SSE",
       "market": "A",
-      "name": "XD科润智",
+      "name": "科润智控",
       "status": "listed"
     },
     {
@@ -37069,6 +37069,13 @@
       "status": "listed"
     },
     {
+      "code": "920097",
+      "exchange": "SSE",
+      "market": "A",
+      "name": "N泓毅",
+      "status": "listed"
+    },
+    {
       "code": "920098",
       "exchange": "SSE",
       "market": "A",
@@ -37184,7 +37191,7 @@
       "code": "920122",
       "exchange": "SSE",
       "market": "A",
-      "name": "中纺标",
+      "name": "XD中纺标",
       "status": "listed"
     },
     {
@@ -38346,7 +38353,7 @@
       "code": "920571",
       "exchange": "SSE",
       "market": "A",
-      "name": "国航远洋",
+      "name": "XD国航远",
       "status": "listed"
     },
     {
@@ -39078,5 +39085,5 @@
       "status": "listed"
     }
   ],
-  "version": "20261217-024018"
+  "version": "20261218-013831"
 }
