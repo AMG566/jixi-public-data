@@ -7,17 +7,17 @@
     "url": "https://amg566.github.io/jixi-public-data/docs/coverage/v1/latest.json"
   },
   "dataset": {
-    "sha256": "7d36433b467944cc09c76aab29ed16d0f77bf2ca2306ddeaa741aba29d37eb3e",
+    "sha256": "5745b83850240171b81aa85f27e516afe3b619e0aa4afd0db368bb9ecb6fc209",
     "url": "https://amg566.github.io/jixi-public-data/docs/datasets/v1/latest.json",
-    "versioned_url": "https://amg566.github.io/jixi-public-data/docs/datasets/v1/20261219-013013.json"
+    "versioned_url": "https://amg566.github.io/jixi-public-data/docs/datasets/v1/20261220-011735.json"
   },
-  "generated_at": "2026-12-19T01:30:13Z",
-  "latest_version": "20261219-013013",
+  "generated_at": "2026-12-20T01:17:35Z",
+  "latest_version": "20261220-011735",
   "minimum_app_version": "1.0.0",
   "recommended_refresh_after_hours": 12,
   "schema_version": 1,
   "stocks": {
-    "sha256": "19b66f40f23f163e76f8f15ef870a003de81aefbf443ed2586ec4a45b3ce4ce9",
+    "sha256": "ff201e15c718c0015f8f978fa0c3a04f9de45996facbbef9aa20215b4429b266",
     "url": "https://amg566.github.io/jixi-public-data/docs/stocks/v1/latest.json"
   }
 }
