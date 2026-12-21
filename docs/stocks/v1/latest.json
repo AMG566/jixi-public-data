@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T01:17:35Z",
+  "generated_at": "2026-12-21T01:28:32Z",
   "schema_version": 1,
   "source": "AKShare / 巨潮资讯公开信息",
   "stocks": [
@@ -5082,7 +5082,7 @@
       "code": "002203",
       "exchange": "SZSE",
       "market": "A",
-      "name": "海亮股份",
+      "name": "海亮材料",
       "status": "listed"
     },
     {
@@ -21028,7 +21028,7 @@
       "code": "600132",
       "exchange": "SSE",
       "market": "A",
-      "name": "XD重庆啤",
+      "name": "重庆啤酒",
       "status": "listed"
     },
     {
@@ -22974,7 +22974,7 @@
       "code": "600519",
       "exchange": "SSE",
       "market": "A",
-      "name": "XD贵州茅",
+      "name": "贵州茅台",
       "status": "listed"
     },
     {
@@ -23212,7 +23212,7 @@
       "code": "600562",
       "exchange": "SSE",
       "market": "A",
-      "name": "国睿科技",
+      "name": "XD国睿科",
       "status": "listed"
     },
     {
@@ -26523,7 +26523,7 @@
       "code": "601619",
       "exchange": "SSE",
       "market": "A",
-      "name": "嘉泽新能",
+      "name": "XD嘉泽新",
       "status": "listed"
     },
     {
@@ -29617,7 +29617,7 @@
       "code": "603508",
       "exchange": "SSE",
       "market": "A",
-      "name": "XD思维列",
+      "name": "思维列控",
       "status": "listed"
     },
     {
@@ -30968,7 +30968,7 @@
       "code": "603883",
       "exchange": "SSE",
       "market": "A",
-      "name": "老百姓",
+      "name": "XD老百姓",
       "status": "listed"
     },
     {
@@ -37072,7 +37072,7 @@
       "code": "920097",
       "exchange": "SSE",
       "market": "A",
-      "name": "N泓毅",
+      "name": "泓毅股份",
       "status": "listed"
     },
     {
@@ -37191,7 +37191,7 @@
       "code": "920122",
       "exchange": "SSE",
       "market": "A",
-      "name": "XD中纺标",
+      "name": "中纺标",
       "status": "listed"
     },
     {
@@ -38353,7 +38353,7 @@
       "code": "920571",
       "exchange": "SSE",
       "market": "A",
-      "name": "XD国航远",
+      "name": "国航远洋",
       "status": "listed"
     },
     {
@@ -39085,5 +39085,5 @@
       "status": "listed"
     }
   ],
-  "version": "20261220-011735"
+  "version": "20261221-012832"
 }
