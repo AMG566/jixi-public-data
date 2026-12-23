@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T03:26:37Z",
+  "generated_at": "2026-12-23T02:44:25Z",
   "schema_version": 1,
   "source": "AKShare / 巨潮资讯公开信息",
   "stocks": [
@@ -20143,6 +20143,13 @@
       "status": "listed"
     },
     {
+      "code": "301639",
+      "exchange": "SZSE",
+      "market": "A",
+      "name": "N优邦科技",
+      "status": "listed"
+    },
+    {
       "code": "301655",
       "exchange": "SZSE",
       "market": "A",
@@ -28280,7 +28287,7 @@
       "code": "603194",
       "exchange": "SSE",
       "market": "A",
-      "name": "中力股份",
+      "name": "XD中力股",
       "status": "listed"
     },
     {
@@ -29197,7 +29204,7 @@
       "code": "603360",
       "exchange": "SSE",
       "market": "A",
-      "name": "百傲化学",
+      "name": "ST百傲",
       "status": "listed"
     },
     {
@@ -29862,7 +29869,7 @@
       "code": "603589",
       "exchange": "SSE",
       "market": "A",
-      "name": "口子窖",
+      "name": "XD口子窖",
       "status": "listed"
     },
     {
@@ -32501,7 +32508,7 @@
       "code": "688045",
       "exchange": "SSE",
       "market": "A",
-      "name": "必易微",
+      "name": "XD必易微",
       "status": "listed"
     },
     {
@@ -39085,5 +39092,5 @@
       "status": "listed"
     }
   ],
-  "version": "20261222-032637"
+  "version": "20261223-024425"
 }
