@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T02:44:25Z",
+  "generated_at": "2026-12-24T02:52:12Z",
   "schema_version": 1,
   "source": "AKShare / 巨潮资讯公开信息",
   "stocks": [
@@ -20146,7 +20146,7 @@
       "code": "301639",
       "exchange": "SZSE",
       "market": "A",
-      "name": "N优邦科技",
+      "name": "C优邦科技",
       "status": "listed"
     },
     {
@@ -21658,7 +21658,7 @@
       "code": "600251",
       "exchange": "SSE",
       "market": "A",
-      "name": "新疆冠农",
+      "name": "XD新疆冠",
       "status": "listed"
     },
     {
@@ -28287,7 +28287,7 @@
       "code": "603194",
       "exchange": "SSE",
       "market": "A",
-      "name": "XD中力股",
+      "name": "中力股份",
       "status": "listed"
     },
     {
@@ -29869,7 +29869,7 @@
       "code": "603589",
       "exchange": "SSE",
       "market": "A",
-      "name": "XD口子窖",
+      "name": "口子窖",
       "status": "listed"
     },
     {
@@ -32508,7 +32508,7 @@
       "code": "688045",
       "exchange": "SSE",
       "market": "A",
-      "name": "XD必易微",
+      "name": "必易微",
       "status": "listed"
     },
     {
@@ -36113,7 +36113,7 @@
       "code": "688717",
       "exchange": "SSE",
       "market": "A",
-      "name": "艾罗能源",
+      "name": "XD艾罗能",
       "status": "listed"
     },
     {
@@ -37191,7 +37191,7 @@
       "code": "920121",
       "exchange": "SSE",
       "market": "A",
-      "name": "江天科技",
+      "name": "XD江天科",
       "status": "listed"
     },
     {
@@ -39092,5 +39092,5 @@
       "status": "listed"
     }
   ],
-  "version": "20261223-024425"
+  "version": "20261224-025212"
 }
