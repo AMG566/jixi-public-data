@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T02:52:12Z",
+  "generated_at": "2026-12-25T02:42:45Z",
   "schema_version": 1,
   "source": "AKShare / 巨潮资讯公开信息",
   "stocks": [
@@ -8239,7 +8239,7 @@
       "code": "002689",
       "exchange": "SZSE",
       "market": "A",
-      "name": "ST远智",
+      "name": "远大智能",
       "status": "listed"
     },
     {
@@ -21658,7 +21658,7 @@
       "code": "600251",
       "exchange": "SSE",
       "market": "A",
-      "name": "XD新疆冠",
+      "name": "新疆冠农",
       "status": "listed"
     },
     {
@@ -21679,7 +21679,7 @@
       "code": "600256",
       "exchange": "SSE",
       "market": "A",
-      "name": "广汇能源",
+      "name": "XD广汇能",
       "status": "listed"
     },
     {
@@ -24626,7 +24626,7 @@
       "code": "600807",
       "exchange": "SSE",
       "market": "A",
-      "name": "济高发展",
+      "name": "ST高发",
       "status": "listed"
     },
     {
@@ -26264,7 +26264,7 @@
       "code": "601339",
       "exchange": "SSE",
       "market": "A",
-      "name": "百隆东方",
+      "name": "XD百隆东",
       "status": "listed"
     },
     {
@@ -26740,7 +26740,7 @@
       "code": "601800",
       "exchange": "SSE",
       "market": "A",
-      "name": "中国交建",
+      "name": "XD中国交",
       "status": "listed"
     },
     {
@@ -29442,7 +29442,7 @@
       "code": "603408",
       "exchange": "SSE",
       "market": "A",
-      "name": "建霖家居",
+      "name": "XD建霖家",
       "status": "listed"
     },
     {
@@ -29484,7 +29484,7 @@
       "code": "603435",
       "exchange": "SSE",
       "market": "A",
-      "name": "嘉德利",
+      "name": "XD嘉德利",
       "status": "listed"
     },
     {
@@ -31521,7 +31521,7 @@
       "code": "605016",
       "exchange": "SSE",
       "market": "A",
-      "name": "百龙创园",
+      "name": "XD百龙创",
       "status": "listed"
     },
     {
@@ -36113,7 +36113,7 @@
       "code": "688717",
       "exchange": "SSE",
       "market": "A",
-      "name": "XD艾罗能",
+      "name": "艾罗能源",
       "status": "listed"
     },
     {
@@ -36471,6 +36471,13 @@
       "exchange": "SSE",
       "market": "A",
       "name": "泰金新能",
+      "status": "listed"
+    },
+    {
+      "code": "688815",
+      "exchange": "SSE",
+      "market": "A",
+      "name": "N羲禾",
       "status": "listed"
     },
     {
@@ -37191,7 +37198,7 @@
       "code": "920121",
       "exchange": "SSE",
       "market": "A",
-      "name": "XD江天科",
+      "name": "江天科技",
       "status": "listed"
     },
     {
@@ -39092,5 +39099,5 @@
       "status": "listed"
     }
   ],
-  "version": "20261224-025212"
+  "version": "20261225-024245"
 }
