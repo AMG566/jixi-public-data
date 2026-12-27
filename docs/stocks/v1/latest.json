@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T02:31:18Z",
+  "generated_at": "2026-12-27T01:46:47Z",
   "schema_version": 1,
   "source": "AKShare / 巨潮资讯公开信息",
   "stocks": [
@@ -39099,5 +39099,5 @@
       "status": "listed"
     }
   ],
-  "version": "20261226-023118"
+  "version": "20261227-014647"
 }
