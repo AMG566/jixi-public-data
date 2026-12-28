@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T01:46:47Z",
+  "generated_at": "2026-12-28T02:17:20Z",
   "schema_version": 1,
   "source": "AKShare / 巨潮资讯公开信息",
   "stocks": [
@@ -21679,7 +21679,7 @@
       "code": "600256",
       "exchange": "SSE",
       "market": "A",
-      "name": "XD广汇能",
+      "name": "广汇能源",
       "status": "listed"
     },
     {
@@ -21784,7 +21784,7 @@
       "code": "600278",
       "exchange": "SSE",
       "market": "A",
-      "name": "东方创业",
+      "name": "XD东方创",
       "status": "listed"
     },
     {
@@ -26264,7 +26264,7 @@
       "code": "601339",
       "exchange": "SSE",
       "market": "A",
-      "name": "XD百隆东",
+      "name": "百隆东方",
       "status": "listed"
     },
     {
@@ -26740,7 +26740,7 @@
       "code": "601800",
       "exchange": "SSE",
       "market": "A",
-      "name": "XD中国交",
+      "name": "中国交建",
       "status": "listed"
     },
     {
@@ -29442,7 +29442,7 @@
       "code": "603408",
       "exchange": "SSE",
       "market": "A",
-      "name": "XD建霖家",
+      "name": "建霖家居",
       "status": "listed"
     },
     {
@@ -29484,7 +29484,7 @@
       "code": "603435",
       "exchange": "SSE",
       "market": "A",
-      "name": "XD嘉德利",
+      "name": "嘉德利",
       "status": "listed"
     },
     {
@@ -31521,7 +31521,7 @@
       "code": "605016",
       "exchange": "SSE",
       "market": "A",
-      "name": "XD百龙创",
+      "name": "百龙创园",
       "status": "listed"
     },
     {
@@ -32970,7 +32970,7 @@
       "code": "688117",
       "exchange": "SSE",
       "market": "A",
-      "name": "圣诺生物",
+      "name": "XD圣诺生",
       "status": "listed"
     },
     {
@@ -36477,7 +36477,7 @@
       "code": "688815",
       "exchange": "SSE",
       "market": "A",
-      "name": "N羲禾",
+      "name": "C羲禾",
       "status": "listed"
     },
     {
@@ -39099,5 +39099,5 @@
       "status": "listed"
     }
   ],
-  "version": "20261227-014647"
+  "version": "20261228-021720"
 }
