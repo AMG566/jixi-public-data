@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T02:17:20Z",
+  "generated_at": "2026-12-29T04:20:11Z",
   "schema_version": 1,
   "source": "AKShare / 巨潮资讯公开信息",
   "stocks": [
@@ -21784,7 +21784,7 @@
       "code": "600278",
       "exchange": "SSE",
       "market": "A",
-      "name": "XD东方创",
+      "name": "东方创业",
       "status": "listed"
     },
     {
@@ -32970,7 +32970,7 @@
       "code": "688117",
       "exchange": "SSE",
       "market": "A",
-      "name": "XD圣诺生",
+      "name": "圣诺生物",
       "status": "listed"
     },
     {
@@ -36540,7 +36540,7 @@
       "code": "688835",
       "exchange": "SSE",
       "market": "A",
-      "name": "高凯技术",
+      "name": "XD高凯技",
       "status": "listed"
     },
     {
@@ -39099,5 +39099,5 @@
       "status": "listed"
     }
   ],
-  "version": "20261228-021720"
+  "version": "20261229-042011"
 }

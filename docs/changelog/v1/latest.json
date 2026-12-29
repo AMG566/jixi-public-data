@@ -1,13 +1,13 @@
 {
-  "dividend_added_count": 0,
+  "dividend_added_count": 1,
   "dividend_changed_count": 378,
-  "dividend_record_count": 378,
+  "dividend_record_count": 379,
   "dividend_removed_count": 0,
-  "generated_at": "2026-12-28T02:17:20Z",
+  "generated_at": "2026-12-29T04:20:11Z",
   "message": "由 GitHub Actions 自动生成",
   "schema_version": 1,
   "stock_added_count": 0,
   "stock_library_count": 5585,
   "stock_removed_count": 0,
-  "version": "20261228-021720"
+  "version": "20261229-042011"
 }
