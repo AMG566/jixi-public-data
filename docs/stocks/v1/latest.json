@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T04:20:11Z",
+  "generated_at": "2026-12-30T02:54:21Z",
   "schema_version": 1,
   "source": "AKShare / 巨潮资讯公开信息",
   "stocks": [
@@ -20146,7 +20146,7 @@
       "code": "301639",
       "exchange": "SZSE",
       "market": "A",
-      "name": "C优邦科技",
+      "name": "优邦科技",
       "status": "listed"
     },
     {
@@ -25193,7 +25193,7 @@
       "code": "600909",
       "exchange": "SSE",
       "market": "A",
-      "name": "华安证券",
+      "name": "XD华安证",
       "status": "listed"
     },
     {
@@ -27769,7 +27769,7 @@
       "code": "603100",
       "exchange": "SSE",
       "market": "A",
-      "name": "川仪股份",
+      "name": "XD川仪股",
       "status": "listed"
     },
     {
@@ -32704,7 +32704,7 @@
       "code": "688076",
       "exchange": "SSE",
       "market": "A",
-      "name": "ST诺泰",
+      "name": "诺泰生物",
       "status": "listed"
     },
     {
@@ -36540,7 +36540,7 @@
       "code": "688835",
       "exchange": "SSE",
       "market": "A",
-      "name": "XD高凯技",
+      "name": "高凯技术",
       "status": "listed"
     },
     {
@@ -39099,5 +39099,5 @@
       "status": "listed"
     }
   ],
-  "version": "20261229-042011"
+  "version": "20261230-025421"
 }
