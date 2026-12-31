@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T02:54:21Z",
+  "generated_at": "2026-12-31T02:55:35Z",
   "schema_version": 1,
   "source": "AKShare / 巨潮资讯公开信息",
   "stocks": [
@@ -20304,6 +20304,13 @@
       "status": "listed"
     },
     {
+      "code": "301698",
+      "exchange": "SZSE",
+      "market": "A",
+      "name": "N宇隆科技",
+      "status": "listed"
+    },
+    {
       "code": "301699",
       "exchange": "SZSE",
       "market": "A",
@@ -25193,7 +25200,7 @@
       "code": "600909",
       "exchange": "SSE",
       "market": "A",
-      "name": "XD华安证",
+      "name": "华安证券",
       "status": "listed"
     },
     {
@@ -26964,7 +26971,7 @@
       "code": "601918",
       "exchange": "SSE",
       "market": "A",
-      "name": "新集能源",
+      "name": "XD新集能",
       "status": "listed"
     },
     {
@@ -27769,7 +27776,7 @@
       "code": "603100",
       "exchange": "SSE",
       "market": "A",
-      "name": "XD川仪股",
+      "name": "川仪股份",
       "status": "listed"
     },
     {
@@ -37695,7 +37702,7 @@
       "code": "920238",
       "exchange": "SSE",
       "market": "A",
-      "name": "长鹰硬科",
+      "name": "XD长鹰硬",
       "status": "listed"
     },
     {
@@ -37920,6 +37927,13 @@
       "exchange": "SSE",
       "market": "A",
       "name": "菊乐股份",
+      "status": "listed"
+    },
+    {
+      "code": "920316",
+      "exchange": "SSE",
+      "market": "A",
+      "name": "N鑫巨宏",
       "status": "listed"
     },
     {
@@ -39099,5 +39113,5 @@
       "status": "listed"
     }
   ],
-  "version": "20261230-025421"
+  "version": "20261231-025535"
 }
